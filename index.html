@@ -29,7 +29,7 @@ const R=[["Visual","Buat peta pikiran dan diagram.","Tandai catatan dengan warna
 ["Auditori","Jelaskan materi dengan suara keras.","Diskusi bersama teman.","Rekam ringkasan lalu dengarkan."],
 ["Kinestetik","Belajar lewat latihan dan praktik.","Pakai sesi 25 menit, lalu bergerak.","Buat contoh nyata atau kartu yang bisa dipindah."]];
 let i=0,a=[];const app=document.getElementById('app');
-// Simulasi: di halaman asli diganti fbq('track', ...)
+
 const track=e=>console.log('[pixel simulasi]',e);
 const show=h=>{app.innerHTML=h;scrollTo(0,0)};
 function home(){i=0;a=[];track('PageView');show(`<h1>Belajar lama tapi gampang lupa?</h1><p>Kenali gaya belajarmu lewat 8 pertanyaan singkat. Untuk siswa SMA dan mahasiswa.</p><button class="p" onclick="start()">Mulai kuis gratis</button>
